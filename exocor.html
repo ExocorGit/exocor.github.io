@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Exocor | Temporary Outage</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      color: #ffffff;
+      background: linear-gradient(135deg, #0a1f33, #003d66);
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    /* subtle animated background glow */
+    body::before {
+      content: "";
+      position: absolute;
+      width: 150%;
+      height: 150%;
+      background: radial-gradient(circle at 20% 30%, rgba(255,255,255,0.08), transparent 40%),
+                  radial-gradient(circle at 80% 70%, rgba(255,255,255,0.05), transparent 40%);
+      animation: float 12s ease-in-out infinite alternate;
+      z-index: 0;
+    }
+
+    @keyframes float {
+      from { transform: translate(0, 0); }
+      to { transform: translate(-30px, -30px); }
+    }
+
+    .card {
+      position: relative;
+      z-index: 1;
+      background: rgba(255,255,255,0.06);
+      backdrop-filter: blur(10px);
+      border-radius: 14px;
+      padding: 50px 40px;
+      width: 90%;
+      max-width: 760px;
+      text-align: center;
+      box-shadow: 0 12px 40px rgba(0,0,0,0.35);
+      border: 1px solid rgba(255,255,255,0.15);
+    }
+
+    .logo {
+      max-width: 260px;
+      margin-bottom: 30px;
+    }
+
+    h1 {
+      font-size: 34px;
+      margin-bottom: 18px;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+    }
+
+    p {
+      font-size: 18px;
+      line-height: 1.6;
+      margin: 12px 0;
+      color: #e0e6ed;
+    }
+
+    .divider {
+      width: 60px;
+      height: 4px;
+      background: #00a3ff;
+      margin: 30px auto;
+      border-radius: 2px;
+    }
+
+    .contact-box {
+      margin-top: 25px;
+      padding: 18px;
+      background: rgba(0,0,0,0.25);
+      border-radius: 10px;
+      font-size: 18px;
+    }
+
+    .phone {
+      font-size: 24px;
+      font-weight: bold;
+      margin-top: 8px;
+      letter-spacing: 1px;
+    }
+
+    a {
+      color: #00c2ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .footer {
+      margin-top: 30px;
+      font-size: 14px;
+      color: #aab4c0;
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 26px;
+      }
+
+      p {
+        font-size: 16px;
+      }
+
+      .phone {
+        font-size: 20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="card">
+
+    <!-- LOGO -->
+    <img src="exocor-logo.png" alt="Exocor Logo" class="logo">
+
+    <h1>We’re Currently Offline</h1>
+
+    <p>
+      Our website is temporarily unavailable due to an unexpected outage.
+    </p>
+
+    <p>
+      Our team is actively working to restore full service as quickly as possible.
+    </p>
+
+    <div class="divider"></div>
+
+    <div class="contact-box">
+      Need immediate assistance?<br>
+      Call us toll-free:
+      <div class="phone">1-888-317-2209</div>
+
+      <div style="margin-top:10px;">
+        or email <a href="mailto:sales@exocor.com">sales@exocor.com</a>
+      </div>
+    </div>
+
+    <div class="footer">
+      Exocor • Welding Filler Metals • Since 1997
+    </div>
+
+  </div>
+
+</body>
+</html>
